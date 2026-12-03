@@ -1,1 +1,3 @@
 # Projekt_NiOdSR
+
+uruchomienie:
